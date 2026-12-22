@@ -1,0 +1,12 @@
+{
+  "name": "co-watch",
+  "version": "1.0.0",
+  "description": "Watch party: multi-user screen sharing (WebRTC) with chat, emoji and password sign-in",
+  "private": true,
+  "license": "MIT",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js", "test": "node test/smoke.js && node test/online.js" },
+  "keywords": ["webrtc", "screen-share", "watch-party", "chat"],
+  "dependencies": { "ws": "^8.18.0" }
+}

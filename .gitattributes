@@ -1,0 +1,5 @@
+# Windows batch files must keep CRLF line endings or labels/blocks can misbehave
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# Shell scripts must keep LF or macOS and Linux refuse to run them
+*.sh text eol=lf
